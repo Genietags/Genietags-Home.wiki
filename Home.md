@@ -17,3 +17,7 @@ As a board advisor, I have worked with Safe Space Labs, helping with project man
 | Technical writing| I have worked for wide range of technology companies, producing technical and user manuals, and company global process documentation |
 | Board advisor| I have worked with Safe Space Labs, helping with project management, project plans and software documentation |
 | Graphic design | I have produced flyers and marketing brochures |
+
+[paul.dixon@genietags.com](mailto:paul.dixon@genietags.com)
+
+
