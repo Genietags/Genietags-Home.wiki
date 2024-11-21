@@ -11,9 +11,9 @@ As a content writer and wine enthusiast, I produce web content for the Boulogne 
 As a freelance graphic designer, I have produced flyers for music festival, marketing brochures and book cover designs and typesetting for publishers.
 As a board advisor, I have worked with Safe Space Labs, helping with project management, project plans and software documentation for their app.
 
-Testing a table
-| col1 | col2| col3 |
---- | --- | ---
-| Col 1 text | Col 2 text | Col 3 text |
 
-
+| **My Skills** | **Description** |
+ --- | ---
+| Technical writing| I have worked for wide range of technology companies, producing technical and user manuals, and company global process documentation |
+| Board advisor| I have worked with Safe Space Labs, helping with project management, project plans and software documentation |
+| Graphic design | I have produced flyers and marketing brochures |
