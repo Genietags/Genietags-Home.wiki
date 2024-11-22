@@ -23,6 +23,8 @@ As a board advisor, I have worked with Safe Space Labs, helping with project man
 | Board advisor| I have worked with Safe Space Labs, helping with project management, project plans and software documentation |
 | Graphic design | I have produced flyers and marketing brochures |
 
+![An image of my logo](https://github.com/Genietags/Genietags-Home/blob/main/Genietags%20logo%20from%20website.jpg)
+
 [paul.dixon@genietags.com](mailto:paul.dixon@genietags.com)
 
 
