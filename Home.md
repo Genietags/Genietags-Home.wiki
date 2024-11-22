@@ -27,4 +27,11 @@ As a board advisor, I have worked with Safe Space Labs, helping with project man
 
 [paul.dixon@genietags.com](mailto:paul.dixon@genietags.com)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=iKsO9zx9n2Q">
+         <img src="https://img.youtube.com/vi/iKsO9zx9n2Q/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
 
