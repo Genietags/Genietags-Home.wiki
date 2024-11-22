@@ -1,4 +1,9 @@
 Welcome to the Genietags-Home wiki!
+
+# Table of Contents
+1. [About Genietags](#About-Genietags)
+2. [About me](#About-me)
+
 # About Genietags
 Genietags provides technical authoring and graphics services for technology companies.
 This includes technical writing but also advisory and consultancy work for start-up companies.
